@@ -1,6 +1,6 @@
 # OpenCommand
 
-OpenCommand is a lightweight, local-first infrastructure command center based on Beszel. The first milestone verifies the native Windows hub, agent and embedded dashboard. Windows and Linux agents, standalone installation and private infrastructure monitoring guide the roadmap.
+OpenCommand is a lightweight, local-first infrastructure command center based on Beszel. The first milestone verified the native Windows hub, agent and embedded dashboard. OpenCommand targets Windows for both the hub and agent, with standalone installation and private infrastructure monitoring.
 
 - [Windows baseline and observed hardware metrics](docs/opencommand/baseline.md)
 - [Development and build instructions](docs/opencommand/development.md)
