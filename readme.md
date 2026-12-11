@@ -1,3 +1,13 @@
+# OpenCommand
+
+OpenCommand is a lightweight, local-first infrastructure command center based on Beszel. The first milestone verifies the native Windows hub, agent and embedded dashboard. Windows and Linux agents, standalone installation and private infrastructure monitoring guide the roadmap.
+
+- [Windows baseline and observed hardware metrics](docs/opencommand/baseline.md)
+- [Development and build instructions](docs/opencommand/development.md)
+- [Roadmap issues](https://github.com/MieleMadness/OpenCommand/issues) and [maintainer board](https://github.com/users/MieleMadness/projects/27)
+
+The upstream project information follows.
+
 # Beszel
 
 Beszel is a lightweight server monitoring platform that includes Docker statistics, historical data, and alert functions.
