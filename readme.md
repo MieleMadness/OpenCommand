@@ -1,5 +1,7 @@
 # OpenCommand
 
+> **Project moved to [TNYlab](https://github.com/MieleMadness/TNYlab).** See the [TNYlab roadmap](https://github.com/MieleMadness/TNYlab/blob/main/docs/roadmap.md) for current direction. This repository retains historical documentation and the original roadmap cards. The project description below reflects the original OpenCommand scope.
+
 OpenCommand is a lightweight, local-first infrastructure command center based on Beszel. The first milestone verified the native Windows hub, agent and embedded dashboard. OpenCommand targets Windows for both the hub and agent, with standalone installation and private infrastructure monitoring.
 
 - [Windows baseline and observed hardware metrics](docs/opencommand/baseline.md)
